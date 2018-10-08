@@ -1,4 +1,4 @@
-Jako pierwszy krok wybieramy nasz serwer discord na, którym chcemy utworzyć naszego webhooka. Oczywiście aby móc stworzyć takowego potrzebujemy odpowiednich permisji, jeśli takowe posiadamy to działamy krok po kroku, wg. infografiki zamieszczonej poniżej. 
+Jako pierwszy krok wybieramy nasz serwer discord na którym chcemy utworzyć naszego webhooka. Oczywiście aby móc stworzyć takowego potrzebujemy odpowiednich permisji, jeśli takowe posiadamy to działamy krok po kroku, wg. infografiki zamieszczonej poniżej. 
 
  ![](https://cdn.discordapp.com/attachments/277024717733494784/498978184113684513/unknown.png)
 
